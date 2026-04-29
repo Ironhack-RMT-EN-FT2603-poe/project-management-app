@@ -1,16 +1,28 @@
 
 import { useState } from "react";
+import axios from "axios";
 
-function AddTask() {
+function AddTask(props) {
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async(e) => {
     e.preventDefault();
+
+    const body = {
+      title: title,
+      description: description,
+      projectId: props.projectId
+    }
+    console.log(body)
 
     try {
       // call the API here to create one task...
       // IMPORTANT: the ID of the Project should be part of the Task data
+      const response = await axios.post("https://project-management-api.edu.ironhack.com/tasks", body)
+      console.log("task created!")
+      props.getData() //* to refresh the data after a new task is created 
+      
     
     } catch (error) {
       console.log(error)

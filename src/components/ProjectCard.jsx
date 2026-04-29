@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
 
-function ProjectCard () {
+function ProjectCard (props) {
   
   return (
     <div className="ProjectCard card">
-      <Link to={``}>
-        <h3>PROJECT_TITLE_HERE</h3>
+      <Link to={`/projects/${props.project.id}`}>
+        <h3>{props.project.title}</h3>
       </Link>
-      <p>PROJECT_DESCRIPTION_HERE</p>
+      <p>{props.project.description}</p>
     </div>
   );
 }
