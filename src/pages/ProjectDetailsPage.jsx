@@ -18,7 +18,7 @@ function ProjectDetailsPage () {
     try {
 
       // call the API here to receive project details...
-      const response = await axios.get(`https://project-management-api.edu.ironhack.com/projects/${projectId}?_embed=tasks`)
+      const response = await axios.get(`${import.meta.env.VITE_SERVER_URL}/projects/${projectId}?_embed=tasks`)
       console.log(response.data)
       setProject(response.data)
 

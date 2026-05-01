@@ -15,7 +15,7 @@ function ProjectListPage() {
     try {
 
       // call the API here to receive all projects...
-      const response = await axios.get("https://project-management-api.edu.ironhack.com/projects")
+      const response = await axios.get(`${import.meta.env.VITE_SERVER_URL}/projects`)
       console.log(response.data)
       setAllProjects(response.data)
 

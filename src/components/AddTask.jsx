@@ -19,7 +19,7 @@ function AddTask(props) {
     try {
       // call the API here to create one task...
       // IMPORTANT: the ID of the Project should be part of the Task data
-      const response = await axios.post("https://project-management-api.edu.ironhack.com/tasks", body)
+      const response = await axios.post(`${import.meta.env.VITE_SERVER_URL}/tasks`, body)
       console.log("task created!")
       props.getData() //* to refresh the data after a new task is created 
       

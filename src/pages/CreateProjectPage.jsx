@@ -19,7 +19,7 @@ function CreateProjectPage() {
     
     try {
       // call the API here to create one project...
-      const response = await axios.post("https://project-management-api.edu.ironhack.com/projects", body)
+      const response = await axios.post(`${import.meta.env.VITE_SERVER_URL}/projects`, body)
       console.log("new project created!")
 
       navigate("/projects")
