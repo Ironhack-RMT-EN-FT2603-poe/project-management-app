@@ -69,3 +69,5 @@ const someVariable = "potato"
 function runPotato() {
   // ....
 }
+
+// simulate add favourite feature
