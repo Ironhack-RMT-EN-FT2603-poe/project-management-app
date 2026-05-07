@@ -62,3 +62,10 @@ function ProjectDetailsPage () {
 }
 
 export default ProjectDetailsPage;
+
+
+// simulate that we are working on a functionality
+const someVariable = "potato"
+function runPotato() {
+  // ....
+}
